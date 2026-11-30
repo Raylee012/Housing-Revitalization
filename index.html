@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>房產活化｜銷售學習筆記</title>
+<meta name="description" content="從保障到資產：房產七大策略、居住成本觀念、六四配房產活化規劃、全景互動試算與風險四問的銷售學習筆記。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f4ee; --bg2:#efe9df; --card:#ffffff; --ink:#1d2433; --ink2:#4a5366; --muted:#7c8494;
+  --line:#e2dbcf; --gold:#b8862f; --gold2:#d9a94a; --goldbg:#fbf3e2; --navy:#16213a;
+  --green:#2f7d5b; --greenbg:#e7f4ee; --red:#b44a3c; --redbg:#fbecea; --blue:#2f5f9e; --bluebg:#e9f0fa;
+  --shadow:0 1px 2px rgba(20,25,40,.05),0 8px 24px rgba(20,25,40,.07);
+  --r:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#11151f; --bg2:#171c28; --card:#1b2130; --ink:#eef0f5; --ink2:#c3c8d4; --muted:#8c94a6;
+    --line:#2a3245; --gold:#e0b25a; --gold2:#f0c873; --goldbg:#2a2416; --navy:#0b0f18;
+    --green:#5cc095; --greenbg:#15281f; --red:#e57f70; --redbg:#2c1a18; --blue:#7fa9e6; --bluebg:#172236;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#11151f; --bg2:#171c28; --card:#1b2130; --ink:#eef0f5; --ink2:#c3c8d4; --muted:#8c94a6;
+  --line:#2a3245; --gold:#e0b25a; --gold2:#f0c873; --goldbg:#2a2416; --navy:#0b0f18;
+  --green:#5cc095; --greenbg:#15281f; --red:#e57f70; --redbg:#2c1a18; --blue:#7fa9e6; --bluebg:#172236;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;line-height:1.8;font-size:16px;overflow-x:hidden}
+.serif{font-family:"Noto Serif TC",serif}
+a{color:inherit}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+
+/* 閱讀進度條 + 頂部導覽列 */
+#progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--gold),var(--gold2));z-index:60}
+nav.top{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav.top .inner{max-width:980px;margin:0 auto;display:flex;align-items:center;gap:10px;padding:8px 16px}
+nav.top .chips{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;-webkit-mask-image:linear-gradient(90deg,#000 92%,transparent)}
+nav.top .chips::-webkit-scrollbar{display:none}
+nav.top a.chip{white-space:nowrap;text-decoration:none;font-size:13.5px;padding:6px 13px;border-radius:999px;color:var(--ink2);transition:.25s;font-weight:500}
+nav.top a.chip:hover{background:var(--bg2)}
+nav.top a.chip.on{background:var(--ink);color:var(--bg);font-weight:700}
+#themeBtn{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;width:36px;height:36px;cursor:pointer;flex:none;font-size:16px;display:grid;place-items:center;transition:transform .2s}
+#themeBtn:hover{transform:scale(1.06)}
+
+/* Hero 視覺區 */
+header.hero{position:relative;overflow:hidden;background:var(--navy);color:#f3efe6;padding:84px 0 72px}
+header.hero::before{content:"";position:absolute;inset:0;background:
+  radial-gradient(600px 300px at 85% 10%,rgba(217,169,74,.28),transparent 60%),
+  radial-gradient(500px 280px at 0% 100%,rgba(70,110,180,.25),transparent 60%)}
+header.hero .grid{position:absolute;inset:0;opacity:.07;background-image:linear-gradient(#fff 1px,transparent 1px),linear-gradient(90deg,#fff 1px,transparent 1px);background-size:44px 44px}
+header.hero .wrap{position:relative}
+.eyebrow{display:inline-block;font-size:13px;letter-spacing:.18em;color:#e8c47c;border:1px solid rgba(232,196,124,.45);padding:4px 12px;border-radius:999px;margin-bottom:22px}
+header.hero h1{font-family:"Noto Serif TC",serif;font-size:clamp(34px,6.4vw,62px);line-height:1.2;font-weight:900;letter-spacing:.02em}
+header.hero h1 em{font-style:normal;color:#f0c873}
+header.hero p.lead{margin-top:20px;font-size:clamp(16px,2.2vw,19px);color:#cfd5e2;max-width:640px}
+.hero-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
+.hero-tags span{font-size:13px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.14);padding:5px 12px;border-radius:999px}
+.hero-quote{margin-top:40px;padding:20px 24px;border-left:3px solid #f0c873;background:rgba(255,255,255,.05);border-radius:0 14px 14px 0;font-family:"Noto Serif TC",serif;font-size:clamp(18px,2.6vw,22px);max-width:680px}
+
+/* 章節通用樣式 */
+section{padding:72px 0 8px}
+.sec-head{margin-bottom:28px}
+.sec-no{font-size:13px;letter-spacing:.2em;color:var(--gold);font-weight:700}
+.sec-head h2{font-family:"Noto Serif TC",serif;font-size:clamp(26px,4.2vw,36px);line-height:1.3;margin-top:6px}
+.sec-head p{color:var(--ink2);margin-top:10px;max-width:720px}
+h3{font-size:19px;line-height:1.5;margin-bottom:8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:24px;box-shadow:var(--shadow)}
+.cards{display:grid;gap:16px}
+.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media (max-width:760px){.c2,.c3{grid-template-columns:1fr}}
+.muted{color:var(--muted)} .small{font-size:14px}
+.hl{background:linear-gradient(transparent 60%,color-mix(in srgb,var(--gold2) 38%,transparent) 60%);padding:0 2px}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;padding:3px 10px;border-radius:999px;background:var(--goldbg);color:var(--gold);margin-bottom:10px}
+.tag.g{background:var(--greenbg);color:var(--green)} .tag.r{background:var(--redbg);color:var(--red)} .tag.b{background:var(--bluebg);color:var(--blue)}
+ul.dots{list-style:none;display:grid;gap:8px}
+ul.dots li{position:relative;padding-left:18px;color:var(--ink2)}
+ul.dots li::before{content:"";position:absolute;left:2px;top:.75em;width:7px;height:7px;border-radius:50%;background:var(--gold)}
+.say{margin-top:14px;padding:14px 16px;border-radius:12px;background:var(--bg2);font-size:15px;color:var(--ink)}
+.say b{color:var(--gold)}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+
+/* 進場動畫 */
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+/* 財富分布長條圖 */
+.bars{display:grid;gap:18px;margin-top:6px}
+.bar-row .lbl{display:flex;justify-content:space-between;font-size:15px;margin-bottom:6px}
+.bar{height:16px;border-radius:999px;background:var(--bg2);overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--gold),var(--gold2));transition:width 1.4s cubic-bezier(.2,.7,.2,1)}
+.bar.alt i{background:linear-gradient(90deg,#7f8aa3,#a9b2c6)}
+
+/* 開場案例對比 */
+.story{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.story>div{padding:26px}
+.story .old{background:var(--redbg)}
+.story .new{background:var(--greenbg)}
+@media (max-width:760px){.story{grid-template-columns:1fr}}
+.big{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(28px,4.6vw,40px);line-height:1.2}
+.big small{font-size:15px;font-family:"Noto Sans TC";font-weight:500;color:var(--ink2);margin-left:4px}
+
+/* 七大策略與互動篩選按鈕 */
+.strat{position:relative;padding-top:28px;transition:opacity .3s,transform .3s}
+.strat.hide{display:none}
+.strat .num{position:absolute;top:-14px;left:22px;width:36px;height:36px;border-radius:12px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:900;font-family:"Noto Serif TC",serif}
+.strat.star .num{background:var(--gold);color:#fff}
+.strat .who{font-size:13.5px;color:var(--muted);margin-bottom:10px}
+.filter-bar{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 24px}
+.filter-btn{font-size:13.5px;padding:8px 14px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink2);cursor:pointer;transition:.2s;font-family:inherit;font-weight:500}
+.filter-btn:hover{background:var(--bg2)}
+.filter-btn.active{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+
+/* 三階段對比 */
+.phase .mark{font-size:22px;font-weight:900;float:right}
+.phase.no .mark{color:var(--red)} .phase.yes .mark{color:var(--green)}
+.phase.yes{border:2px solid var(--green)}
+
+/* 資產負債表 */
+.bs{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:12px;font-size:15px}
+.bs div{padding:12px 16px}
+.bs .h{background:var(--bg2);font-weight:700}
+.bs .tot{border-top:1px dashed var(--line);font-weight:700}
+.bs div:nth-child(odd){border-right:1px solid var(--line)}
+
+/* 時間軸 */
+.tl{position:relative;margin-top:8px;padding-left:28px}
+.tl::before{content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;background:linear-gradient(var(--gold),var(--green))}
+.tl .st{position:relative;margin-bottom:22px}
+.tl .st::before{content:"";position:absolute;left:-25px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--card);border:3px solid var(--gold)}
+.tl .st.fin::before{border-color:var(--green);background:var(--green)}
+.tl .yr{font-size:13px;font-weight:700;color:var(--gold);letter-spacing:.08em}
+.tl .st.fin .yr{color:var(--green)}
+
+/* 數據方塊 */
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+@media (max-width:760px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.stat{text-align:center;padding:22px 12px}
+.stat .n{font-family:"Noto Serif TC",serif;font-weight:900;font-size:clamp(28px,4.4vw,38px);color:var(--gold);line-height:1.1}
+.stat .d{font-size:13.5px;color:var(--ink2);margin-top:8px}
+
+/* 全景互動試算器 */
+.calc{display:grid;grid-template-columns:1fr 1.05fr;gap:24px;align-items:start}
+@media (max-width:820px){.calc{grid-template-columns:1fr}}
+.field{margin-bottom:14px}
+.field label{display:flex;justify-content:space-between;font-size:14.5px;margin-bottom:4px;color:var(--ink2)}
+.field label b{color:var(--gold);font-variant-numeric:tabular-nums;font-size:15px}
+input[type=range]{width:100%;accent-color:var(--gold);height:26px;cursor:pointer}
+.out{display:grid;gap:10px}
+.out-group-title{font-size:12.5px;font-weight:700;letter-spacing:.12em;color:var(--muted);text-transform:uppercase;margin-top:6px;margin-bottom:2px}
+.out .o{display:flex;justify-content:space-between;align-items:baseline;padding:12px 16px;border-radius:12px;background:var(--bg2);font-size:14.5px;gap:10px}
+.out .o b{font-size:19px;font-variant-numeric:tabular-nums;text-align:right}
+.out .o.pos{background:var(--greenbg)} .out .o.pos b{color:var(--green)}
+.out .o.neg{background:var(--redbg)} .out .o.neg b{color:var(--red)}
+.out .o.highlight{background:var(--goldbg);border:1px solid color-mix(in srgb,var(--gold) 35%,transparent)}
+.out .o.highlight b{color:var(--gold)}
+.settle-badge{padding:12px 16px;border-radius:12px;font-size:14px;font-weight:700;line-height:1.5}
+.settle-badge.ok{background:var(--greenbg);color:var(--green);border:1px solid color-mix(in srgb,var(--green) 30%,transparent)}
+.settle-badge.warn-box{background:var(--redbg);color:var(--red);border:1px solid color-mix(in srgb,var(--red) 30%,transparent)}
+
+/* FAQ 摺疊問答 */
+details.qa{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;box-shadow:var(--shadow);overflow:hidden}
+details.qa summary{cursor:pointer;list-style:none;padding:18px 22px;font-weight:700;display:flex;gap:12px;align-items:center}
+details.qa summary::-webkit-details-marker{display:none}
+details.qa summary .q{flex:none;width:28px;height:28px;border-radius:9px;background:var(--goldbg);color:var(--gold);display:grid;place-items:center;font-size:14px}
+details.qa summary::after{content:"＋";margin-left:auto;color:var(--muted);transition:transform .3s}
+details.qa[open] summary::after{transform:rotate(45deg)}
+details.qa .a{padding:0 22px 20px 62px;color:var(--ink2)}
+@media (max-width:560px){details.qa .a{padding-left:22px}}
+
+/* 金句收藏區 */
+.quotes{columns:2;column-gap:16px}
+@media (max-width:760px){.quotes{columns:1}}
+.qt{break-inside:avoid;margin-bottom:16px;padding:22px 22px 18px;border-radius:var(--r);background:var(--card);border:1px solid var(--line);box-shadow:var(--shadow);position:relative;cursor:pointer;transition:transform .25s}
+.qt.hide{display:none}
+.qt:hover{transform:translateY(-3px)}
+.qt::before{content:"“";position:absolute;top:-6px;left:14px;font-family:"Noto Serif TC",serif;font-size:56px;color:var(--gold2);opacity:.5;line-height:1}
+.qt p{font-family:"Noto Serif TC",serif;font-size:17.5px;line-height:1.7;position:relative}
+.qt .ctx{font-size:13px;color:var(--muted);margin-top:8px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.qt .qcat{font-size:11.5px;padding:2px 8px;border-radius:999px;background:var(--bg2);color:var(--ink2)}
+.qt.copied::after{content:"✓ 已複製";position:absolute;right:14px;top:12px;font-size:12px;font-weight:700;color:var(--green);background:var(--greenbg);padding:2px 8px;border-radius:999px}
+
+/* 隨堂小測驗 */
+.quiz-item{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:var(--shadow);margin-bottom:16px}
+.quiz-q{font-weight:700;font-size:16.5px;margin-bottom:14px;color:var(--ink)}
+.quiz-opts{display:grid;gap:10px}
+.quiz-opt{text-align:left;padding:12px 16px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--ink);cursor:pointer;font-size:15px;font-family:inherit;transition:.2s;line-height:1.5}
+.quiz-opt:hover:not(:disabled){border-color:var(--gold);background:var(--goldbg)}
+.quiz-opt.correct{background:var(--greenbg);border-color:var(--green);color:var(--green);font-weight:700}
+.quiz-opt.wrong{background:var(--redbg);border-color:var(--red);color:var(--red)}
+.quiz-opt:disabled{cursor:default}
+.quiz-fb{margin-top:12px;padding:12px 16px;border-radius:12px;font-size:14px;background:var(--bg2);color:var(--ink2);display:none}
+.quiz-fb.show{display:block}
+.quiz-header-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:20px}
+.score-pill{padding:6px 14px;border-radius:999px;background:var(--goldbg);color:var(--gold);font-weight:700;font-size:14px}
+.btn-reset{background:none;border:1px solid var(--line);color:var(--ink2);padding:6px 14px;border-radius:999px;font-size:13.5px;cursor:pointer;font-family:inherit}
+.btn-reset:hover{background:var(--bg2)}
+
+/* 本機行動清單 */
+.todo-item{display:flex;align-items:flex-start;justify-content:space-between;gap:10px;padding:12px 14px;border-radius:12px;background:var(--bg2);margin-bottom:10px}
+.todo-label{display:flex;align-items:flex-start;gap:10px;cursor:pointer;flex:1;font-size:15px}
+.todo-label input[type=checkbox]{margin-top:5px;width:17px;height:17px;accent-color:var(--gold);cursor:pointer;flex:none}
+.todo-text.done{text-decoration:line-through;color:var(--muted)}
+.todo-del{background:none;border:none;color:var(--muted);cursor:pointer;font-size:14px;padding:2px 6px}
+.todo-del:hover{color:var(--red)}
+.todo-form{display:flex;gap:8px;margin-top:14px}
+.todo-input{flex:1;padding:11px 14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:15px;font-family:inherit}
+.todo-input:focus{outline:none;border-color:var(--gold)}
+.todo-submit{padding:11px 18px;border-radius:12px;border:none;background:var(--ink);color:var(--bg);font-weight:700;font-size:14.5px;cursor:pointer;font-family:inherit;white-space:nowrap}
+.todo-submit:hover{opacity:.9}
+.notes-area{width:100%;min-height:150px;padding:14px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-size:14.5px;font-family:inherit;line-height:1.7;resize:vertical}
+.notes-area:focus{outline:none;border-color:var(--gold)}
+
+.warn{border-left:4px solid var(--red);background:var(--redbg);border-radius:0 14px 14px 0;padding:18px 20px}
+footer{margin-top:80px;padding:44px 20px 60px;border-top:1px solid var(--line);text-align:center;color:var(--muted);font-size:14px;background:var(--bg2)}
+footer .disclaimer-title{color:var(--ink);font-weight:700;font-size:15.5px;margin-bottom:8px}
+footer p{max-width:680px;margin:0 auto;line-height:1.8}
+#toTop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);box-shadow:var(--shadow);cursor:pointer;opacity:0;pointer-events:none;transition:.3s;font-size:18px;z-index:40}
+#toTop.show{opacity:1;pointer-events:auto}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<header class="hero">
+  <div class="grid"></div>
+  <div class="wrap">
+    <span class="eyebrow">銷售學習筆記 · 房產商機</span>
+    <h1>從保障到資產<br>用<em>房產活化</em>打開不一樣的談資</h1>
+    <p class="lead">一位做了多年醫療險的處經理，如何把「房子」這個話題變成單位下半年六、七成業績的來源——七大房產策略、居住成本觀念、六四配標準規劃、全景試算與風險四問，一次整理。</p>
+    <div class="hero-tags"><span>房產七策略</span><span>居住成本</span><span>六四配</span><span>理財性貸款</span><span>傳承與特留分</span><span>全景試算器</span></div>
+    <div class="hero-quote">如果人生只剩下一間房子，那不是最好的結局。</div>
+  </div>
+</header>
+
+<!-- 精簡為 9 個核心導覽標籤，手機滑動更順暢 -->
+<nav class="top">
+  <div class="inner">
+    <div class="chips" id="chips">
+      <a class="chip" href="#why">起心動念</a>
+      <a class="chip" href="#case">開場案例</a>
+      <a class="chip" href="#seven">七大策略</a>
+      <a class="chip" href="#asset">三大觀念</a>
+      <a class="chip" href="#plan">六四配</a>
+      <a class="chip" href="#calc">全景試算</a>
+      <a class="chip" href="#risk">風險四問</a>
+      <a class="chip" href="#mind">心法與金句</a>
+      <a class="chip" href="#quiz">測驗與行動</a>
+    </div>
+    <button id="themeBtn" aria-label="切換深淺色" title="切換深淺色主題">◐</button>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- 01 -->
+<section id="why">
+  <div class="sec-head rv">
+    <div class="sec-no">01 · 起心動念</div>
+    <h2>為什麼一個賣醫療險的人，開始談房子？</h2>
+    <p>不是為了套利，也不是為了衝業績，而是發現：有一大群客戶的風險，<span class="hl">光靠買保障解決不了</span>。</p>
+  </div>
+
+  <div class="cards c2">
+    <div class="card rv">
+      <span class="tag">世界不平等報告</span>
+      <h3>台灣的財富，越來越集中</h3>
+      <div class="bars" id="bars">
+        <div class="bar-row"><div class="lbl"><span>所得前 10% 的人口</span><b>拿走約 48%</b></div><div class="bar"><i data-w="48"></i></div></div>
+        <div class="bar-row"><div class="lbl"><span>收入較低的一群人</span><b>只拿約 12%</b></div><div class="bar alt"><i data-w="12"></i></div></div>
+      </div>
+      <p class="note">講師引用的報導數字，用來說明「購買力」的落差。</p>
+    </div>
+    <div class="card rv">
+      <span class="tag r">購買力的天花板</span>
+      <h3>收入不增加，購買力就不會增加</h3>
+      <ul class="dots">
+        <li>40 歲客戶買重大傷病 100 萬保額，年繳約 5–6 萬、繳 20 年總繳約 120 萬——很多人心裡卡著一根刺。</li>
+        <li>一次金買到 150、200 萬就「極限」了，再叫他多拿 5 萬、10 萬出來，拿不出來。</li>
+        <li>全台將近一半人口的購買力無法再提升——<b>不是保險不好，是他們沒錢。</b></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card rv" style="margin-top:16px">
+    <span class="tag b">講師自身經歷</span>
+    <h3>最認同保險的人，也看見保險的極限</h3>
+    <p class="muted">講師本身持有重大傷病卡，每四週到醫院施打一次生物製劑，一年 13 針、醫療費將近百萬，而且「不會好、也不會死，就是一直花錢」。他從那年起每年做約 100 萬 FYC，幾乎全是醫療實支實付。他對保障的認同毋庸置疑——也正因如此，他更清楚有些客戶的問題，只賣保障是解不開的。</p>
+    <div class="say"><b>核心觀念：</b>不規劃有風險，規劃也有風險。我們不是先替客戶篩選他「要什麼」，而是我們有沒有足夠的談資，讓客戶<b>選擇</b>他要面對什麼樣的事情。就像騎車、開車、搭公車都有風險——重點是客觀評估哪個選擇能降低風險。</div>
+  </div>
+</section>
+
+<!-- 02 -->
+<section id="case">
+  <div class="sec-head rv">
+    <div class="sec-no">02 · 開場案例</div>
+    <h2>年輕夫妻幫爸媽買長照，最後一張都沒賣</h2>
+    <p>打羽球認識的轉介紹客戶，想幫 60 歲的媽媽、63 歲的爸爸買長照險，剛好遇上長照險停售前夕——照以前的做法，這是一張「一定簽得下來」的單。</p>
+  </div>
+
+  <div class="story rv">
+    <div class="old">
+      <span class="tag r">以前的我會這樣賣</span>
+      <div class="big">50 萬<small>／年 保費</small></div>
+      <ul class="dots" style="margin-top:12px">
+        <li>爸媽各買月給付 3 萬的長照，兩人年繳約 50 萬。</li>
+        <li>這對夫妻年收合計約 100 萬，兄弟姊妹都不分擔。</li>
+        <li>談風險、談人性、說「這是還本的，就當存錢」→ 強迫成交。</li>
+      </ul>
+      <div class="say">「還不用等爸媽長照，你們夫妻就先長照了——不用結婚、不用生小孩、生活也不用過了。」<br><span class="muted small">年收 100 萬拿 50 萬買長照，你會給這張單掌聲嗎？</span></div>
+    </div>
+    <div class="new">
+      <span class="tag g">換一個角度問</span>
+      <div class="big">約 4,000 萬<small>板橋三層透天</small></div>
+      <ul class="dots" style="margin-top:12px">
+        <li>「你們家住哪？」——板橋車站旁，新板特區周邊。</li>
+        <li>「公寓還是透天？」——三層透天，約 30 坪。</li>
+        <li>周邊新案每坪破百萬，老透天保守估也有數千萬。</li>
+      </ul>
+      <div class="say">「你不用買長照，爸媽已經留下最好的資產。」<br><span class="muted small">但若不做任何規劃，長照風險一樣會發生——到時候這間房子只剩下兩條路：借錢，或賣掉。</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 -->
+<section id="seven">
+  <div class="sec-head rv">
+    <div class="sec-no">03 · 房產七大策略</div>
+    <h2>跟房子有關的商機，就這七個</h2>
+    <p>講師一整年把所有房產案件歸納成七大策略，每一個都有實際個案。點擊下方情境按鈕，快速篩選對應的切入策略。</p>
+  </div>
+
+  <div class="card rv" style="margin-bottom:22px;background:var(--goldbg);border-color:transparent">
+    <span class="tag">最好用的開場問句</span>
+    <p class="serif" style="font-size:clamp(19px,2.8vw,23px);line-height:1.6">「大哥／阿姨，這間房子以後是要留給哥哥，還是留給妹妹？」</p>
+    <p class="muted small" style="margin-top:8px">只要客戶「一間房、兩個小孩」或「房子與孩子比例分配不均」，這句話就能立刻開啟房產話題。長輩多半回「以後再說」——不是不想處理，是因為講給誰都不對、也不知道怎麼處理。延伸問法：「如果哥哥拿房、妹妹拿等值現金，要不要聽聽看怎麼做？」</p>
+  </div>
+
+  <!-- 互動情境篩選器 -->
+  <div class="filter-bar rv" id="stratFilter">
+    <button class="filter-btn active" data-cat="all">全部七大策略</button>
+    <button class="filter-btn" data-cat="inherit">①–③ 傳承類：想把房子留給孩子</button>
+    <button class="filter-btn" data-cat="adjust">④–⑤ 調整類：房子太大、孩子不要</button>
+    <button class="filter-btn" data-cat="cashflow">⑥–⑦ 活化類：有房但缺金流</button>
+  </div>
+
+  <div class="cards c2" id="stratGrid">
+    <div class="card strat rv" data-cat="inherit"><div class="num">1</div>
+      <h3>贈與</h3><div class="who">適合：孩子有自住需求</div>
+      <ul class="dots">
+        <li>壞處：土增稅不能減免；贈與稅通常還好（老屋公告現值低）。</li>
+        <li>真正的痛點是孩子日後轉售的房地合一稅很高。</li>
+        <li>但孩子若自住滿 6 年，享 400 萬免稅額、超過部分 10% 稅率，交易成本就很低。</li>
+      </ul>
+      <div class="say"><b>商機：</b>贈與後的房產活化——孩子拿到房子不賣、自住，再做活化規劃。</div>
+    </div>
+    <div class="card strat rv" data-cat="inherit"><div class="num">2</div>
+      <h3>買賣</h3><div class="who">適合：一間房、兩個孩子，想公平</div>
+      <ul class="dots">
+        <li>父母提前把房子賣給其中一個孩子，父母拿到價金。</li>
+        <li>價金不能回流給孩子，但<b>可以拿去買保單</b>放大資產，日後留給另一個孩子。</li>
+        <li>結局：一間房變「一間房＋一份等值資產」。</li>
+      </ul>
+      <p class="note">二親等間買賣須留意資金來源與價格合理性，避免被視為贈與。</p>
+    </div>
+    <div class="card strat rv" data-cat="inherit"><div class="num">3</div>
+      <h3>繼承（遺囑＋特留分）</h3><div class="who">適合：不想提前給、孩子也買不起</div>
+      <ul class="dots">
+        <li>寫遺囑沒有業績，但遺囑一定會侵害到另一個孩子的特留分。</li>
+        <li>做法一：資產型保單，受益人指定拿房的孩子，讓他用現金補償手足。</li>
+        <li>做法二：特留分保單，預先準備清償特留分的資金，避免手足為錢反目。</li>
+      </ul>
+      <div class="say">「你辛苦一輩子的財富，結果讓孩子們老死不相往來——這是你生小孩的目的嗎？」</div>
+    </div>
+    <div class="card strat rv" data-cat="adjust"><div class="num">4</div>
+      <h3>大房換小房</h3><div class="who">適合：孩子都搬出去，夫妻守著大透天</div>
+      <ul class="dots">
+        <li>兩夫妻住 70 坪透天，實際只用到一樓，年紀越大越難整理、爬上爬下。</li>
+        <li>換小一點、離市中心近一點、離孩子近一點——方便也安心。</li>
+        <li>坪數的差額變成現金，再放大資產留給孩子＝部分獲利了結。</li>
+      </ul>
+    </div>
+    <div class="card strat rv" data-cat="adjust"><div class="num">5</div>
+      <h3>賣房變現</h3><div class="who">適合：想留房給孩子，但孩子未必想要</div>
+      <ul class="dots">
+        <li>孩子不住、嫌麻煩的老房子，留給他反而增加困擾。</li>
+        <li>「爛地不如拿現金」——有沒有好好問過孩子要不要？</li>
+        <li>試算「生前賣」與「死後繼承再賣」哪個好，商機就出現了。</li>
+      </ul>
+    </div>
+    <div class="card strat star rv" data-cat="cashflow"><div class="num">6</div>
+      <h3>房產活化 ★ 本場主題</h3><div class="who">適合：有房、無貸款，但生活拮据</div>
+      <ul class="dots">
+        <li>「窮到只剩下一間房子」的客群：叫他買什麼都說沒錢。</li>
+        <li>有資產、沒金流；未來的長照、退休、醫療風險，靠保費解決不了。</li>
+      </ul>
+      <div class="say">如果公司說「你是 VIP，這張保費我們出九成、你只付一成」，他買不買？<b>買。</b>所以「不需要保險」是假的——<b>他只是沒錢。</b></div>
+    </div>
+    <div class="card strat rv" data-cat="cashflow"><div class="num">7</div>
+      <h3>房貸減壓</h3><div class="who">適合：有房、有房貸，月付壓力大</div>
+      <ul class="dots">
+        <li>房產活化的變形版本。</li>
+        <li>針對還在繳房貸的客戶，重新安排負債與現金流，減輕每月壓力。</li>
+      </ul>
+    </div>
+  </div>
+  <p class="note rv">稅務數字以講者課堂說明為準，實際個案請依最新稅法及專業人士意見試算。</p>
+</section>
+
+<!-- 04 -->
+<section id="asset">
+  <div class="sec-head rv">
+    <div class="sec-no">04 · 觀念轉換之一</div>
+    <h2>房子可以拿來住，但它也是資產</h2>
+    <p>要談房產活化，第一個要解決的問題：<span class="hl">客戶必須認同房子是資產的一部分</span>。</p>
+  </div>
+
+  <div class="cards c2">
+    <div class="card rv">
+      <span class="tag">講師自己的房子</span>
+      <div class="big">963 萬 → 1,700 萬</div>
+      <p class="muted" style="margin-top:10px">為了帶媽媽同住，在桃園重劃區買約 50 坪的房子，當年每坪約 17 萬，現在市值約 1,700 萬。</p>
+      <div class="say">「請問我有賺到錢嗎？」——<b>沒有。</b>因為它只是被「住」著。資產增加了，遺產稅要繳得更多，但跟生活一點關係都沒有。</div>
+    </div>
+    <div class="card rv">
+      <span class="tag b">上一代的買房邏輯</span>
+      <ul class="dots">
+        <li>成家立業 → 買房就是拿來住。</li>
+        <li>錢不夠才跟銀行借，賺到錢就趕快還，「不要給銀行賺利息」。</li>
+        <li>結果利率降了、房價漲了，當年兩三百萬的房子變成一兩千萬——但觀念沒變。</li>
+      </ul>
+      <p class="muted small" style="margin-top:12px">工具提醒：可透過 MyData 線上平台查詢財產清冊，用健保卡＋手機認證即可看到不動產資訊。</p>
+    </div>
+  </div>
+
+  <div class="card rv" style="margin-top:16px">
+    <span class="tag g">看懂有錢人怎麼用房子</span>
+    <h3>同樣 3,400 萬：放現金 vs 買房子</h3>
+    <div class="cards c2" style="margin-top:10px">
+      <div style="padding:16px;border-radius:12px;background:var(--redbg)"><b>留現金</b><div class="big" style="font-size:30px;margin-top:6px">約 680 萬<small>遺產稅（以 20% 舉例）</small></div></div>
+      <div style="padding:16px;border-radius:12px;background:var(--greenbg)"><b>現金買房</b><div class="big" style="font-size:30px;margin-top:6px">約 140 萬<small>以評定／公告現值計</small></div></div>
+    </div>
+    <ul class="dots" style="margin-top:16px">
+      <li><b>分配：</b>買兩間格局一樣的，孩子一人一間，公平不偏心。</li>
+      <li><b>不壓死資金：</b>現金買完再增貸約八成出來運用，資產不會全卡在房子裡。</li>
+      <li><b>負債可扣除：</b>未償還債務可自遺產總額中扣除（遺贈稅法第 17 條）。</li>
+      <li><b>講師觀點：</b>政府打房打的是「購屋貸款」，現金買房後再增貸屬不同性質。</li>
+    </ul>
+    <div class="say">房價難跌的原因，正是因為它是一種資產。既然我們是<b>金融保險從業人員</b>，保障是本業，但金融素養也該是我們的談資。</div>
+  </div>
+</section>
+
+<!-- 05 -->
+<section id="cost">
+  <div class="sec-head rv">
+    <div class="sec-no">05 · 觀念轉換之二</div>
+    <h2>沒有房貸的高價屋，居住成本其實很高</h2>
+    <p>客戶認同房子是資產之後，第二件要討論的事：住在這間沒有貸款的房子裡，<span class="hl">你每個月的成本是多少</span>？</p>
+  </div>
+
+  <div class="card rv">
+    <span class="tag">案例：大安區老公寓</span>
+    <p class="muted">退休夫妻搬去新店山區住，把大安區一間市值約 3,000 萬、早已沒有貸款的老公寓給從小同住的女兒住，因為她通勤太辛苦。</p>
+    <div class="stats" style="margin-top:18px">
+      <div class="stat card"><div class="n">3,000萬</div><div class="d">房子市值＝資產價值</div></div>
+      <div class="stat card"><div class="n">≈19萬</div><div class="d">若穩健配置，每月可得現金流</div></div>
+      <div class="stat card"><div class="n">4萬</div><div class="d">女兒的月薪</div></div>
+      <div class="stat card"><div class="n" style="color:var(--red)">−15萬</div><div class="d">每月「倒貼」讓女兒體驗人生</div></div>
+    </div>
+    <div class="say" style="margin-top:18px">「大哥，讓女兒住當然沒問題。但在我的觀點裡，你等於每個月用 19 萬的現金流，換女兒住在裡面賺 4 萬的薪水。」<br><span class="muted small">目的不是叫客戶不要給孩子住，而是讓他意識到：一間沒有房貸、價值很高的房子，正在默默放棄每月該拿的被動收入。</span></div>
+  </div>
+
+  <div class="cards c2" style="margin-top:16px">
+    <div class="card rv">
+      <span class="tag b">對業務夥伴最有感的比喻</span>
+      <h3>年終獎金少發 20 萬，你會不會追？</h3>
+      <p class="muted">一年 100 萬 FC 的夥伴，發薪日發現一筆 20 萬的獎金沒入帳——一定會去問。因為那是「應該拿而沒拿到」的錢。那每個月沒拿到的房子現金流，為什麼從來不在意？<b style="color:var(--ink)">因為不認為房子是資產。</b></p>
+    </div>
+    <div class="card rv">
+      <span class="tag r">傳統劇本：只為繳房貸的一生</span>
+      <ul class="dots">
+        <li>22 歲出社會月薪 4 萬，每月存 2.5 萬，8 年存到 240 萬頭期。</li>
+        <li>只能買 1,000 多萬的房子，貸款 1,000 萬，每月還約 4 萬。</li>
+        <li>薪水剩不多，不敢結婚、不敢生小孩、沒錢買保險、沒錢存退休金。</li>
+        <li>60 歲終於還完，房子漲到 2,400 萬——捨不得賣，然後走了，房子充公。</li>
+      </ul>
+      <div class="say">如果投胎可以選劇本，這張角色卡你要不要？可是有多少人正在走這個劇本？</div>
+    </div>
+  </div>
+
+  <div class="card rv" style="margin-top:16px;background:var(--goldbg);border-color:transparent">
+    <h3>「有錢的窮人」：有資產，沒金流</h3>
+    <p class="muted">資產 3,000 萬，每個月只花 1 萬塊過日子，等生病嗎？錢是讓生活變好的工具，生不帶來、死不帶去。<b style="color:var(--ink)">你把自己活得很憋屈，孩子的格局也不會大。</b></p>
+    <p class="muted small" style="margin-top:8px">講師額外提醒：退休後一定要養成重訓習慣——散步、跳舞是有氧，60 歲後肌肉每年都在流失。</p>
+  </div>
+</section>
+
+<!-- 06 -->
+<section id="loan">
+  <div class="sec-head rv">
+    <div class="sec-no">06 · 觀念轉換之三</div>
+    <h2>貸款有兩種，你怕的是哪一種？</h2>
+    <p>大多數人聽到「貸款」是負面的，因為認為欠債是負擔。但貸款其實分成兩種。</p>
+  </div>
+  <div class="cards c2">
+    <div class="card rv"><span class="tag r">消費性貸款</span><h3>提前享樂</h3><p class="muted">借來花掉就沒了——買跑車、出國、幫孩子還債，都會變成<b style="color:var(--ink)">實質負債</b>。</p></div>
+    <div class="card rv"><span class="tag g">理財性貸款</span><h3>把未來的效益提前拿到現在</h3><p class="muted">要存 200 萬可能要 10 年；增貸 200 萬，每年付銀行幾萬塊利息，就能把未來 10 年的效益先拿到現在用。</p></div>
+  </div>
+  <div class="cards c2" style="margin-top:16px">
+    <div class="card rv">
+      <span class="tag">資產負債表</span>
+      <h3>增貸 1,000 萬買資產，淨資產不變</h3>
+      <div class="bs">
+        <div class="h">資產</div><div class="h">負債</div>
+        <div>房子 1,200 萬</div><div>房貸 1,000 萬</div>
+        <div>現金→資產 1,000 萬</div><div></div>
+        <div class="tot">合計 2,200 萬</div><div class="tot">淨資產 1,200 萬</div>
+      </div>
+      <p class="note">只要把錢拿去「買資產」，就沒有增加實質負債。</p>
+    </div>
+    <div class="card rv">
+      <span class="tag b">誰需要做？三個條件</span>
+      <ul class="dots">
+        <li><b>稅：</b>有沒有遺產稅、贈與稅的問題？</li>
+        <li><b>分配：</b>孩子之間怎麼分得公平？</li>
+        <li><b>缺錢：</b>退休、醫療、長照的金流夠不夠？</li>
+      </ul>
+      <div class="say">三個都沒有，客戶不會做——就像一位年薪很高、稅與分配都規劃好的經理，對她來說房產活化只是「便當加顆滷蛋」，有吃沒吃都不會怎樣。<b>但你的客戶只有勞保年金和孩子要給不給的孝親費。</b>別用自己的角度去想客戶的需要。</div>
+    </div>
+  </div>
+  <p class="note rv">講師也提到：保費融資的核心就是「借錢買」，房產活化可以想成是它的小規模版本——重點永遠是先做風險評估。</p>
+</section>
+
+<!-- 07 -->
+<section id="plan">
+  <div class="sec-head rv">
+    <div class="sec-no">07 · 房產活化標準規劃</div>
+    <h2>三個階段的演進：最後只學「六四配」</h2>
+    <p>市面上的做法很多，講師的結論是：前兩種不要做，學標準的第三種就好。</p>
+  </div>
+
+  <div class="cards c3">
+    <div class="card phase no rv"><span class="mark">✕</span><span class="tag r">第一階段</span><h3>套利：全部買基金</h3>
+      <ul class="dots small">
+        <li>客戶要背 30 年房貸，壓力大。</li>
+        <li>配息不固定：從 8 萬掉到 6 萬，客戶只看到「少了 2 萬」→ 客訴。</li>
+        <li>淨值會波動：若死在低點、帳戶價值低於房貸餘額，就變成實質負債。</li>
+      </ul></div>
+    <div class="card phase no rv"><span class="mark">✕</span><span class="tag r">第二階段</span><h3>八二配＋寬限期</h3>
+      <ul class="dots small">
+        <li>保單可做身故回補，但資金變少。</li>
+        <li>要搭寬限期、3 年後轉貸，或回復型房貸只繳息……</li>
+        <li>你都聽不懂，客戶更聽不懂——<b>越複雜，客戶越不會接受。</b></li>
+      </ul></div>
+    <div class="card phase yes rv"><span class="mark">✓</span><span class="tag g">第三階段</span><h3>六四配：標準規劃</h3>
+      <ul class="dots small">
+        <li>一般本利攤還房貸，不談寬限期、不談回復型。</li>
+        <li><b>60%</b> 買月配息基金 → 配息繳房貸。</li>
+        <li><b>40%</b> 買短年期繳的保單 → 保價金複利成長，到期清償房貸。</li>
+      </ul></div>
+  </div>
+
+  <div class="card rv" style="margin-top:22px">
+    <span class="tag">標準案例：60 歲的阿姨</span>
+    <h3>台中一間 1,200 萬、已無房貸的房子</h3>
+    <p class="muted">房貸利率約 2.7%，增貸 1,000 萬、30 年本利攤，每月還款約 4 萬。600 萬配置月配息基金，400 萬買兩年期繳的保單。</p>
+
+    <div class="cards c2" style="margin-top:18px">
+      <div style="padding:18px;border-radius:14px;background:var(--bg2)">
+        <b>沒有規劃</b>
+        <p class="muted small" style="margin-top:6px">15 年後：房子更老、價格隨行情變動、一樣沒有貸款。什麼事都沒發生。</p>
+      </div>
+      <div style="padding:18px;border-radius:14px;background:var(--greenbg)">
+        <b>有規劃</b>
+        <p class="muted small" style="margin-top:6px">15 年後：房子一樣老、一樣增值、一樣可自住或出租、一樣沒有房貸——<b style="color:var(--ink)">但多了 800 多萬，而且之後每年還能領。</b></p>
+      </div>
+    </div>
+
+    <div class="tl" style="margin-top:26px">
+      <div class="st rv"><div class="yr">第 0 年</div><b>增貸 1,000 萬，六四分配</b><p class="muted small">600 萬月配息基金（講師配置為兩檔組合，可依各自論述調整）＋ 400 萬兩年期繳保單。</p></div>
+      <div class="st rv"><div class="yr">第 1–15 年</div><b>月配息約 5.5 萬，繳完 4 萬房貸還多 1 萬多</b><p class="muted small">每月像走路撿到錢的「小確幸」，就像普發現金、春節紅包——不會財富自由，但很舒服。15 年累計領回約 260 萬。也可撥一點去買防癌險或定期定額。</p></div>
+      <div class="st rv"><div class="yr">第 16 年</div><b>房貸餘額約 560 萬，保價金約 590 萬 → 保單解約，房貸全部結清</b><p class="muted small">結算：無房貸＋前 15 年領回約 260 萬＋基金帳戶約 600 萬 ≈ 多出 860 萬。</p></div>
+      <div class="st fin rv"><div class="yr">第 16 年起</div><b>每年約 60 萬，領到 95 歲</b><p class="muted small">此時 75 歲、實支實付剛好到期——健康時是退休金，生病時是醫療金，失能時是長照金。</p></div>
+    </div>
+
+    <div class="say"><b>換個角度看：</b>這像一張「繳費 15 年、保障終身」的契約，但繳費期間不是你繳錢，是你在<b>領錢</b>。反過來，若 60 歲客戶要買一張「75 歲起月領 5 萬、有醫療帳戶、有長照金」的保單，至少要先準備約 1,500 萬現金、總保費約 1,800 萬。</div>
+    <p class="note">合規提醒：貸款資金不得勸誘投保；基金配息與淨值不保證，實際數字以建議書與商品條款為準。</p>
+  </div>
+</section>
+
+<!-- 08 全景互動試算器（含匯率壓力測試與第16年結算） -->
+<section id="calc">
+  <div class="sec-head rv">
+    <div class="sec-no">08 · 全景互動試算</div>
+    <h2>面談實戰試算：現金流 × 匯率壓力 × 結清年份</h2>
+    <p>拉動下方滑桿，動態檢視「每月現金流打平狀況」、「美元匯率波動壓力」以及「預計結清年份的房貸餘額 vs. 預估保價金」。</p>
+  </div>
+  <div class="card rv">
+    <div class="calc">
+      <div>
+        <div class="field"><label>增貸金額 <b id="vLoan"></b></label><input type="range" id="loanAmt" min="200" max="3000" step="50" value="1000"></div>
+        <div class="field"><label>房貸利率 <b id="vRate"></b></label><input type="range" id="rate" min="1.5" max="4.5" step="0.05" value="2.7"></div>
+        <div class="field"><label>貸款年期 <b id="vYears"></b></label><input type="range" id="years" min="10" max="40" step="1" value="30"></div>
+        <div class="field"><label>配置基金比例（其餘配置保單） <b id="vRatio"></b></label><input type="range" id="ratio" min="30" max="100" step="5" value="60"></div>
+        <div class="field"><label>假設基金年化配息率 <b id="vYield"></b></label><input type="range" id="yield" min="3" max="12" step="0.5" value="11"></div>
+        <div class="field"><label>美元匯率壓力測試（基準 32.5 元） <b id="vFx"></b></label><input type="range" id="fxRate" min="27.0" max="34.0" step="0.1" value="32.5"></div>
+        <div class="field"><label>預計保單解約結清年份 <b id="vSettleYr"></b></label><input type="range" id="settleYr" min="10" max="25" step="1" value="15"></div>
+      </div>
+
+      <div class="out">
+        <div class="out-group-title">一、每月現金流概算</div>
+        <div class="o"><span>每月房貸本息（本利攤）</span><b id="oPay"></b></div>
+        <div class="o"><span>每月基金配息（含匯率換算）</span><b id="oDiv"></b></div>
+        <div class="o" id="oNetBox"><span>每月現金流結餘（小確幸）</span><b id="oNet"></b></div>
+        <div class="o"><span>投入短年期保單本金</span><b id="oPol"></b></div>
+
+        <div class="out-group-title" style="margin-top:12px">二、<span id="lblSettleTitle">第 15 年末</span>全景結算</div>
+        <div class="o highlight"><span>累計領取小確幸（每月結餘加總）</span><b id="oAccNet"></b></div>
+        <div class="o"><span>該年末剩餘房貸本金</span><b id="oRemLoan"></b></div>
+        <div class="o"><span>預估保單價值準備金（複利概算）</span><b id="oEstPol"></b></div>
+        <div id="settleStatus" class="settle-badge ok"></div>
+        <div class="o pos"><span>結清房貸後，每月純被動現金流</span><b id="oAfterFree"></b></div>
+      </div>
+    </div>
+    <p class="note" style="margin-top:16px">※ 合規與試算說明：以上為課堂概算模型，基金配息率、美元匯率與保單宣告利率皆會變動且不保證；貸款資金不得勸誘投保，實際數字請以正式商品建議書與銀行核貸條件為準。</p>
+  </div>
+</section>
+
+<!-- 09 -->
+<section id="risk">
+  <div class="sec-head rv">
+    <div class="sec-no">09 · 風險四問</div>
+    <h2>做任何事，都要能自己分辨風險在哪</h2>
+    <p>不要只是聽人家說就去做——下面是客戶與夥伴最常問的四個問題，以及講師的回應邏輯。</p>
+  </div>
+  <details class="qa rv"><summary><span class="q">1</span>房貸利率會不會漲回以前的 10%？</summary>
+    <div class="a">就像現在不會有人換一支 iPhone 8——那個年代過去了。若房貸真到 10%，台幣定存可能七、八成，那大家都不會投資了；利率低，市場才有前景。利率就算升到 3%，持有成本增加，但每月仍有結餘，影響的只是「小確幸」多寡。</div></details>
+  <details class="qa rv"><summary><span class="q">2</span>美元匯率大跌怎麼辦？</summary>
+    <div class="a">若匯率從 32、33 掉到 28，每月配息換回台幣少幾千塊，但房貸仍然有人幫你繳（可直接拉動上方試算器的「美元匯率壓力測試」給客戶看）。利率與匯率影響的，都只是每月結餘的多與少。</div></details>
+  <details class="qa rv"><summary><span class="q">3</span>基金遇到金融海嘯、配息下降怎麼辦？</summary>
+    <div class="a">景氣一定會跌，但歷史上跌完都會漲——政府、資本家、企業家都希望景氣好。大盤跌 20%、30% 時，<b>保價金不會跌</b>，可以用<b>保單借款</b>（不是解約）拿資金去低點加碼，單位數增加、景氣回來後配息也跟著回來。原則只有一個：無論景氣好壞，15 年後都要把房貸結清，剩下的全是利潤。</div></details>
+  <details class="qa rv"><summary><span class="q">4</span>客戶中途身故怎麼辦？</summary>
+    <div class="a">保單身故保障可直接償還負債（案例中約 930 萬），房貸清償後，剩下的資產留給孩子。</div></details>
+
+  <div class="card rv" style="margin-top:20px">
+    <span class="tag r">原則：不要貪婪</span>
+    <h3>一千萬就夠了</h3>
+    <p class="muted">做房產活化的目的不是讓客戶貪婪，而是解決他老年的長照、退休與醫療問題。管理 600 萬的帳戶睡得著，管理 2,000 萬可能就睡不著——不要讓客戶、也不要讓自己不舒服。最後追求的是<b style="color:var(--ink)">圓滿</b>。</p>
+  </div>
+
+  <div class="warn rv" style="margin-top:16px">
+    <b>合規提醒（整理者補充）</b>
+    <p class="small" style="margin-top:6px;color:var(--ink2)">客戶資金來源若涉及貸款或保單借款，依主管機關規範須落實 KYC 與財務適合度評估，不得以招攬為目的勸誘客戶借款投保。基金屬投資商品，淨值與配息皆不保證。實際執行請依公司最新規範、商品條款及核保規定辦理，稅務問題請洽專業人士。</p>
+  </div>
+</section>
+
+<!-- 10 -->
+<section id="mind">
+  <div class="sec-head rv">
+    <div class="sec-no">10 · 業務心法與成果</div>
+    <h2>學房產，不是要你丟掉醫療險</h2>
+    <p>很多人學了房產案件之後「壞掉」，不想再談醫療險。講師同一週照樣簽了四件月繳醫療險——房產是<span class="hl">在原本的工作習慣下，多一種談資</span>。</p>
+  </div>
+
+  <div class="stats rv">
+    <div class="stat card"><div class="n">110%</div><div class="d">單位達成率<br><span class="muted small">同期全國約 55–60%</span></div></div>
+    <div class="stat card"><div class="n">6–7 成</div><div class="d">下半年業績<br>來自房產相關案件</div></div>
+    <div class="stat card"><div class="n">12 位</div><div class="d">夥伴手上<br>有房產案件在談</div></div>
+    <div class="stat card"><div class="n">近 4 成</div><div class="d">單位 MDRT 比例<br>成立以來最高</div></div>
+  </div>
+  <p class="note rv">講師個人：過去每年約 100 萬 FYC（全是醫療險），調整談資後年度約 200 萬 FYC。單場一件 1,000 萬規模的案件約 23 萬 FYC。</p>
+
+  <div class="cards c3" style="margin-top:20px">
+    <div class="card rv"><span class="tag">心法 1</span><h3>你可以不賣，但不能不會</h3><p class="muted small">沒人能強迫你做不喜歡的事，客戶也可以不買。但身為金融保險從業人員，聽完之後不能不懂。</p></div>
+    <div class="card rv"><span class="tag">心法 2</span><h3>自己先做，最有說服力</h3><p class="muted small">先理解、安排好自己的資產分配，你只是在分享自己怎麼想、怎麼做——這比任何簡報都有力。</p></div>
+    <div class="card rv"><span class="tag">心法 3</span><h3>分層經營團隊，不硬塞</h3><p class="muted small">並非所有夥伴都適合談房產：新人先練好基本功、中階夥伴找對市場切入、資深夥伴把整套資產傳承工具用熟。</p></div>
+  </div>
+
+  <div class="card rv" style="margin-top:16px;background:var(--goldbg);border-color:transparent">
+    <span class="tag">一個故事：從最後一排，走到第一排</span>
+    <h3>你今天多學一種談資，未來就多一條路</h3>
+    <p class="muted">講師分享：過去在研討會上坐在最後一排的人，因為願意不斷更新自己的金融素養與談資，幾年之內一步步走到了第一排的講台上。市場永遠不會缺客戶，缺的是能用客戶聽得懂的語言，替他解決真問題的人。</p>
+  </div>
+</section>
+
+<!-- 11 金句收藏（含分類過濾與一鍵複製） -->
+<section id="quotes">
+  <div class="sec-head rv">
+    <div class="sec-no">11 · 金句收藏</div>
+    <h2>點一下就能複製的實戰金句</h2>
+    <p>依面談階段篩選金句，點擊任一張卡片即可一鍵複製到剪貼簿，隨時傳訊息或做面談準備。</p>
+  </div>
+
+  <div class="filter-bar rv" id="quoteFilter">
+    <button class="filter-btn active" data-qcat="all">全部金句 (12)</button>
+    <button class="filter-btn" data-qcat="open">破冰開場</button>
+    <button class="filter-btn" data-qcat="flip">觀念翻轉</button>
+    <button class="filter-btn" data-qcat="risk">抗拒與風險</button>
+    <button class="filter-btn" data-qcat="mind">業務激勵</button>
+  </div>
+
+  <div class="quotes rv" id="quoteGrid">
+    <div class="qt" data-qcat="flip" onclick="copyQuote(this)">
+      <p>如果人生只剩下一間房子，那不是最好的結局。</p>
+      <div class="ctx"><span>點破「有資產沒現金流」的晚年困境</span><span class="qcat">觀念翻轉</span></div>
+    </div>
+    <div class="qt" data-qcat="open" onclick="copyQuote(this)">
+      <p>大哥／阿姨，這間房子以後是要留給哥哥，還是留給妹妹？</p>
+      <div class="ctx"><span>一房多子家庭最自然的破冰問句</span><span class="qcat">破冰開場</span></div>
+    </div>
+    <div class="qt" data-qcat="flip" onclick="copyQuote(this)">
+      <p>「不需要保險」是假的——他只是沒錢。只要幫他把沉睡的房產活化，購買力就出來了。</p>
+      <div class="ctx"><span>看穿客戶拒絕背後的真實原因</span><span class="qcat">觀念翻轉</span></div>
+    </div>
+    <div class="qt" data-qcat="open" onclick="copyQuote(this)">
+      <p>你不用買長照，爸媽已經留下最好的資產；但若不做規劃，未來長照發生時，這間房子只剩兩條路：借錢，或賣掉。</p>
+      <div class="ctx"><span>高房價家庭談長照風險的切入點</span><span class="qcat">破冰開場</span></div>
+    </div>
+    <div class="qt" data-qcat="flip" onclick="copyQuote(this)">
+      <p>你辛苦一輩子的財富，結果讓孩子們老死不相往來——這是你生小孩的目的嗎？</p>
+      <div class="ctx"><span>溝通遺囑與特留分預留現金的關鍵</span><span class="qcat">觀念翻轉</span></div>
+    </div>
+    <div class="qt" data-qcat="flip" onclick="copyQuote(this)">
+      <p>在我的觀點裡，你等於每個月用 19 萬的現金流，換女兒住在裡面賺 4 萬的薪水。</p>
+      <div class="ctx"><span>計算「無貸款高價屋」的隱形居住成本</span><span class="qcat">觀念翻轉</span></div>
+    </div>
+    <div class="qt" data-qcat="flip" onclick="copyQuote(this)">
+      <p>錢是讓生活變好的工具，生不帶來、死不帶去。你把自己活得很憋屈，孩子的格局也不會大。</p>
+      <div class="ctx"><span>勸「有錢的窮人」善待自己的退休生活</span><span class="qcat">觀念翻轉</span></div>
+    </div>
+    <div class="qt" data-qcat="risk" onclick="copyQuote(this)">
+      <p>消費性貸款是提前享樂，會變成實質負債；理財性貸款是把未來 10 年的效益提前拿到現在用。</p>
+      <div class="ctx"><span>化解長輩對「借錢／房貸」的恐懼</span><span class="qcat">抗拒與風險</span></div>
+    </div>
+    <div class="qt" data-qcat="risk" onclick="copyQuote(this)">
+      <p>利率和匯率影響的，都只是每個月多出來「小確幸」的多與少；但房貸依然有人幫你繳。</p>
+      <div class="ctx"><span>回應升息與美元匯率波動的標準答案</span><span class="qcat">抗拒與風險</span></div>
+    </div>
+    <div class="qt" data-qcat="risk" onclick="copyQuote(this)">
+      <p>做房產活化的目的不是貪婪，管理 600 萬睡得著，管理 2,000 萬可能就睡不著——最後追求的是圓滿。</p>
+      <div class="ctx"><span>守住六四配安全邊界，不過度槓桿</span><span class="qcat">抗拒與風險</span></div>
+    </div>
+    <div class="qt" data-qcat="mind" onclick="copyQuote(this)">
+      <p>我們不是先替客戶篩選他要什麼，而是我們有沒有足夠的談資，讓客戶選擇他要面對什麼樣的事情。</p>
+      <div class="ctx"><span>專業顧問的核心自我定位</span><span class="qcat">業務激勵</span></div>
+    </div>
+    <div class="qt" data-qcat="mind" onclick="copyQuote(this)">
+      <p>你可以不賣，但不能不會；自己先理解、先安排好，你只是在分享自己怎麼做。</p>
+      <div class="ctx"><span>給業務夥伴的底氣與行動提醒</span><span class="qcat">業務激勵</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 12 實戰情境小測驗 -->
+<section id="quiz">
+  <div class="sec-head rv">
+    <div class="sec-no">12 · 實戰情境小測驗</div>
+    <h2>考考自己：面談現場你會怎麼回？</h2>
+    <p>透過 4 題實戰情境單選題，檢核是否掌握了本堂課的溝通邏輯與風控原則。</p>
+  </div>
+
+  <div class="quiz-header-bar rv">
+    <span class="score-pill" id="quizScore">目前得分：0 / 4</span>
+    <button class="btn-reset" onclick="resetQuiz()">重新作答</button>
+  </div>
+
+  <div id="quizContainer" class="rv"></div>
+</section>
+
+<!-- 13 本週客戶盤點與行動清單 -->
+<section id="action">
+  <div class="sec-head rv">
+    <div class="sec-no">13 · 本週行動與盤點筆記</div>
+    <h2>把學習變成業績：本週客戶盤點清單</h2>
+    <p>勾選已完成的演練動作，並寫下你聯想到的潛在客戶名單（所有資料皆自動儲存在你的裝置瀏覽器中）。</p>
+  </div>
+
+  <div class="cards c2 rv">
+    <div class="card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:14px">
+        <h3 style="margin:0">課後行動檢核表</h3>
+        <span class="small muted" id="saveHint">💾 自動儲存中</span>
+      </div>
+      <div id="todoList"></div>
+      <form class="todo-form" onsubmit="addTodo(event)">
+        <input type="text" id="todoInput" class="todo-input" placeholder="新增我的行動項目...">
+        <button type="submit" class="todo-submit">新增</button>
+      </form>
+    </div>
+
+    <div class="card">
+      <h3>潛在客戶名單與面談筆記</h3>
+      <p class="small muted" style="margin-bottom:10px">寫下「有房無貸」、「一房兩子」或「大房換小房」的客戶名單與切入策略：</p>
+      <textarea id="clientNotes" class="notes-area" oninput="saveNotes()" placeholder="例如：&#10;1. 陳大哥（板橋透天無貸款，兩個小孩，下次見面用『房子留給哥哥還是妹妹』破冰）&#10;2. 林阿姨（大安區老公寓給女兒住，聊聊居住成本與退休現金流）"></textarea>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- 頁尾：依指定設定不放訓練組名稱，清楚呈現完整免責警語 -->
+<footer>
+  <div class="wrap">
+    <div class="disclaimer-title">免責與合規警語</div>
+    <p>
+      此筆記為課堂示範，實際數字需洽詢業務人員。<br>
+      本筆記依課程內容整理，講者與案例人物均已匿名化；基金配息與淨值不保證，貸款資金不得以招攬為目的勸誘投保，貸款條件、保單條款及稅務規劃請依最新法規與專業人士評估為準。
+    </p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到頂部" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script>
+// 1. 深淺色主題切換
+const themeBtn = document.getElementById('themeBtn');
+const root = document.documentElement;
+try {
+  const savedTheme = localStorage.getItem('house_choice_theme');
+  if (savedTheme) root.setAttribute('data-theme', savedTheme);
+} catch (e) {}
+
+themeBtn.addEventListener('click', () => {
+  const isDark = root.getAttribute('data-theme') === 'dark' ||
+    (!root.getAttribute('data-theme') && window.matchMedia('(prefers-color-scheme: dark)').matches);
+  const next = isDark ? 'light' : 'dark';
+  root.setAttribute('data-theme', next);
+  try { localStorage.setItem('house_choice_theme', next); } catch (e) {}
+});
+
+// 2. 閱讀進度條、回到頂部按鈕與導覽列高亮
+const progress = document.getElementById('progress');
+const toTop = document.getElementById('toTop');
+const chips = document.querySelectorAll('nav.top a.chip');
+const sections = Array.from(chips).map(c => document.querySelector(c.getAttribute('href'))).filter(Boolean);
+
+window.addEventListener('scroll', () => {
+  const h = document.documentElement;
+  const pct = (h.scrollTop / (h.scrollHeight - h.clientHeight)) * 100;
+  progress.style.width = Math.min(100, Math.max(0, pct)) + '%';
+  toTop.classList.toggle('show', h.scrollTop > 500);
+
+  let cur = '';
+  const pos = h.scrollTop + 140;
+  sections.forEach(sec => {
+    if (sec.offsetTop <= pos) cur = '#' + sec.id;
+  });
+  chips.forEach(c => c.classList.toggle('on', c.getAttribute('href') === cur));
+}, { passive: true });
+
+// 3. 滾動進場動畫與長條圖動畫
+const io = new IntersectionObserver(entries => {
+  entries.forEach(en => {
+    if (en.isIntersecting) {
+      en.target.classList.add('in');
+      if (en.target.querySelector('#bars')) {
+        en.target.querySelectorAll('#bars i').forEach(bar => {
+          bar.style.width = bar.dataset.w + '%';
+        });
+      }
+      io.unobserve(en.target);
+    }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+
+// 4. 七大策略互動情境篩選器
+document.querySelectorAll('#stratFilter .filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#stratFilter .filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const cat = btn.dataset.cat;
+    document.querySelectorAll('#stratGrid .strat').forEach(card => {
+      if (cat === 'all' || card.dataset.cat === cat) {
+        card.classList.remove('hide');
+      } else {
+        card.classList.add('hide');
+      }
+    });
+  });
+});
+
+// 5. 全景互動試算器（含匯率壓力測試與第 N 年結算）
+const elLoan = document.getElementById('loanAmt');
+const elRate = document.getElementById('rate');
+const elYears = document.getElementById('years');
+const elRatio = document.getElementById('ratio');
+const elYield = document.getElementById('yield');
+const elFx = document.getElementById('fxRate');
+const elSettle = document.getElementById('settleYr');
+
+function fmtWan(num) {
+  return num.toLocaleString('zh-TW', { maximumFractionDigits: 1 }) + ' 萬';
+}
+function fmtYuan(num) {
+  return Math.round(num).toLocaleString('zh-TW') + ' 元';
+}
+
+function updateCalc() {
+  const loanWan = parseFloat(elLoan.value);
+  const annualRate = parseFloat(elRate.value) / 100;
+  const totalYears = parseInt(elYears.value, 10);
+  const fundRatio = parseFloat(elRatio.value) / 100;
+  const divYield = parseFloat(elYield.value) / 100;
+  const fx = parseFloat(elFx.value);
+  const settleYears = parseInt(elSettle.value, 10);
+
+  // 更新滑桿顯示值
+  document.getElementById('vLoan').textContent = loanWan + ' 萬元';
+  document.getElementById('vRate').textContent = elRate.value + ' %';
+  document.getElementById('vYears').textContent = totalYears + ' 年';
+  document.getElementById('vRatio').textContent = `基金 ${elRatio.value}% / 保單 ${100 - elRatio.value}%`;
+  document.getElementById('vYield').textContent = elYield.value + ' %';
+  document.getElementById('vFx').textContent = fx.toFixed(1) + ' 元';
+  document.getElementById('vSettleYr').textContent = `第 ${settleYears} 年末`;
+  document.getElementById('lblSettleTitle').textContent = `第 ${settleYears} 年末`;
+
+  // 房貸本利攤還計算
+  const P = loanWan * 10000;
+  const r = annualRate / 12;
+  const n = totalYears * 12;
+  const monthlyPay = r === 0 ? P / n : (P * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+
+  // 基金與保單配置
+  const fundWan = loanWan * fundRatio;
+  const polWan = loanWan * (1 - fundRatio);
+
+  // 假設基準匯率 32.5 進場，隨匯率滑桿反映台幣領息變化
+  const fxFactor = fx / 32.5;
+  const monthlyDiv = (fundWan * 10000 * divYield / 12) * fxFactor;
+  const monthlyNet = monthlyDiv - monthlyPay;
+
+  // 結清年份計算（上限不超過貸款總年期）
+  const effectiveSettleMonths = Math.min(settleYears * 12, n);
+  let remLoan = 0;
+  if (effectiveSettleMonths < n) {
+    remLoan = r === 0
+      ? P * (1 - effectiveSettleMonths / n)
+      : P * (Math.pow(1 + r, n) - Math.pow(1 + r, effectiveSettleMonths)) / (Math.pow(1 + r, n) - 1);
+  }
+  const remLoanWan = remLoan / 10000;
+
+  // 累計小確幸
+  const accNetWan = (monthlyNet * effectiveSettleMonths) / 10000;
+
+  // 預估保單價值準備金（以短年期高宣告利率保單約 2.65% 複利概算，貼近案例 400萬第16年約590萬）
+  const estPolWan = polWan * Math.pow(1.0265, settleYears);
+
+  // 更新輸出 DOM
+  document.getElementById('oPay').textContent = fmtYuan(monthlyPay);
+  document.getElementById('oDiv').textContent = fmtYuan(monthlyDiv);
+
+  const oNetBox = document.getElementById('oNetBox');
+  const oNet = document.getElementById('oNet');
+  oNet.textContent = (monthlyNet >= 0 ? '+' : '') + fmtYuan(monthlyNet);
+  oNetBox.className = 'o ' + (monthlyNet >= 0 ? 'pos' : 'neg');
+
+  document.getElementById('oPol').textContent = fmtWan(polWan);
+  document.getElementById('oAccNet').textContent = (accNetWan >= 0 ? '+' : '') + fmtWan(accNetWan);
+  document.getElementById('oRemLoan').textContent = fmtWan(remLoanWan);
+  document.getElementById('oEstPol').textContent = fmtWan(estPolWan);
+  document.getElementById('oAfterFree').textContent = fmtYuan(monthlyDiv) + ' / 月';
+
+  // 結清判斷提示框
+  const diffWan = estPolWan - remLoanWan;
+  const statusEl = document.getElementById('settleStatus');
+  if (polWan === 0) {
+    statusEl.className = 'settle-badge warn-box';
+    statusEl.textContent = '⚠️ 目前未配置保單（0%），第 ' + settleYears + ' 年末尚有 ' + fmtWan(remLoanWan) + ' 房貸需自行償還。';
+  } else if (diffWan >= 0) {
+    statusEl.className = 'settle-badge ok';
+    statusEl.textContent = `✓ 第 ${settleYears} 年末保價金足以全額清償剩餘房貸，還多出約 ${fmtWan(diffWan)} 現金！`;
+  } else {
+    statusEl.className = 'settle-badge warn-box';
+    statusEl.textContent = `△ 第 ${settleYears} 年末保價金距離清償房貸尚差約 ${fmtWan(Math.abs(diffWan))}（可適度調高保單比例或延後 1～2 年結清）。`;
+  }
+}
+
+[elLoan, elRate, elYears, elRatio, elYield, elFx, elSettle].forEach(el => {
+  el.addEventListener('input', updateCalc);
+});
+updateCalc();
+
+// 6. 金句分類篩選與一鍵複製
+document.querySelectorAll('#quoteFilter .filter-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    document.querySelectorAll('#quoteFilter .filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    const qcat = btn.dataset.qcat;
+    document.querySelectorAll('#quoteGrid .qt').forEach(card => {
+      if (qcat === 'all' || card.dataset.qcat === qcat) {
+        card.classList.remove('hide');
+      } else {
+        card.classList.add('hide');
+      }
+    });
+  });
+});
+
+function copyQuote(el) {
+  const text = el.querySelector('p').innerText;
+  const ta = document.createElement('textarea');
+  ta.value = text;
+  ta.style.position = 'fixed';
+  ta.style.opacity = '0';
+  document.body.appendChild(ta);
+  ta.select();
+  try {
+    document.execCommand('copy');
+    el.classList.add('copied');
+    setTimeout(() => el.classList.remove('copied'), 1800);
+  } catch (e) {}
+  document.body.removeChild(ta);
+}
+
+// 7. 實戰情境小測驗
+const quizData = [
+  {
+    q: '1. 年收合計 100 萬的年輕夫妻想幫父母買年繳 50 萬的長照險，依講師的實戰邏輯，第一句該怎麼引導？',
+    options: [
+      '趁停售前趕快刷卡，告訴他們這是還本型保單當存錢',
+      '先關心父母住哪裡、房子是公寓還是透天，盤點爸媽是否已有高價值房產',
+      '建議他們把保額砍半，改買定期醫療險就好'
+    ],
+    ans: 1,
+    exp: '解析：年收 100 萬硬扛 50 萬保費會拖垮生活品質。先問出父母擁有板橋透天（約 4,000 萬），就能把話題從「硬擠保費」轉向「如何活化既有房產應對長照風險」。'
+  },
+  {
+    q: '2. 大安區一間市值 3,000 萬、無貸款的公寓免費給月薪 4 萬的女兒住，講師如何幫父母算出「隱形居住成本」？',
+    options: [
+      '每月只需繳幾千元房屋稅與水電費，居住成本幾乎是零',
+      '3,000 萬若穩健配置每月可得約 19 萬現金流，扣除女兒 4 萬月薪，等於每月倒貼 15 萬',
+      '應該立刻把房子賣掉，叫女兒自己去外面租房子'
+    ],
+    ans: 1,
+    exp: '解析：目的不是叫父母趕走孩子，而是讓父母意識到「沒有房貸的高價屋」正在默默放棄每月應得的被動現金流。'
+  },
+  {
+    q: '3. 在標準「六四配」房產活化規劃中，為什麼 40% 要配置短年期繳的保單，而不是全部拿去買高配息基金？',
+    options: [
+      '因為保單的配息率比基金還要高',
+      '保單保價金穩健複利成長（第 16 年足以清償剩餘房貸），且中途身故可償還負債、避免波動風險',
+      '因為銀行規定增貸資金只能買保險'
+    ],
+    ans: 1,
+    exp: '解析：100% 買基金要背 30 年房貸且承受淨值波動風險；搭配 40% 保單可在第 16 年把房貸歸零，並提供身故還債保障網。'
+  },
+  {
+    q: '4. 當遇到金融海嘯、基金配息與淨值下跌 20%～30% 時，講師建議的標準應對 SOP 是什麼？',
+    options: [
+      '恐慌停損，立刻把基金和保單全部解約還銀行',
+      '保單保價金不會跌，可善用「保單借款」低點加碼增加單位數，待景氣回升、15 年後仍結清房貸',
+      '停止繳納銀行房貸，等景氣變好再說'
+    ],
+    ans: 1,
+    exp: '解析：大盤下跌時保單保價金不受市場波動影響，利用保單借款（非解約）逢低加碼可累積更多單位數，守住「15 年後結清房貸」的核心原則。'
+  }
+];
+
+let userAns = new Array(quizData.length).fill(null);
+
+function renderQuiz() {
+  const box = document.getElementById('quizContainer');
+  box.innerHTML = quizData.map((item, qi) => {
+    const picked = userAns[qi];
+    const optsHtml = item.options.map((opt, oi) => {
+      let cls = 'quiz-opt';
+      if (picked !== null) {
+        if (oi === item.ans) cls += ' correct';
+        else if (oi === picked) cls += ' wrong';
+      }
+      return `<button class="${cls}" ${picked !== null ? 'disabled' : ''} onclick="pickQuiz(${qi}, ${oi})">${opt}</button>`;
+    }).join('');
+
+    const fbCls = picked !== null ? 'quiz-fb show' : 'quiz-fb';
+    const prefix = picked === item.ans ? '🎉 答對了！' : '💡 觀念解析：';
+
+    return `
+      <div class="quiz-item">
+        <div class="quiz-q">${item.q}</div>
+        <div class="quiz-opts">${optsHtml}</div>
+        <div class="${fbCls}"><b>${prefix}</b>${item.exp}</div>
+      </div>
+    `;
+  }).join('');
+
+  const score = userAns.filter((a, i) => a === quizData[i].ans).length;
+  document.getElementById('quizScore').textContent = `目前得分：${score} / ${quizData.length}`;
+}
+
+function pickQuiz(qi, oi) {
+  if (userAns[qi] !== null) return;
+  userAns[qi] = oi;
+  renderQuiz();
+}
+
+function resetQuiz() {
+  userAns = new Array(quizData.length).fill(null);
+  renderQuiz();
+}
+renderQuiz();
+
+// 8. 本機行動清單與筆記 (LocalStorage)
+const LS_TODOS = 'house_choice_todos_v2';
+const LS_NOTES = 'house_choice_notes_v2';
+
+const defaultTodos = [
+  { id: 1, text: '盤點 3 位「有房無貸」或「一房兩子」的舊客戶名單', done: false },
+  { id: 2, text: '開口練習破冰句：「房子以後是要留給哥哥，還是留給妹妹？」', done: false },
+  { id: 3, text: '用「全景試算器」演練一遍第 16 年結清房貸與匯率壓力測試', done: false },
+  { id: 4, text: '檢視自己的資產配置，做到「自己先做，最有說服力」', done: false }
+];
+
+let todos = [];
+
+function initStorage() {
+  try {
+    const savedT = localStorage.getItem(LS_TODOS);
+    todos = savedT ? JSON.parse(savedT) : defaultTodos;
+    const savedN = localStorage.getItem(LS_NOTES);
+    if (savedN !== null) document.getElementById('clientNotes').value = savedN;
+  } catch (e) {
+    todos = defaultTodos;
+  }
+  renderTodos();
+}
+
+function renderTodos() {
+  const list = document.getElementById('todoList');
+  list.innerHTML = todos.map(t => `
+    <div class="todo-item">
+      <label class="todo-label">
+        <input type="checkbox" ${t.done ? 'checked' : ''} onchange="toggleTodo(${t.id})">
+        <span class="todo-text ${t.done ? 'done' : ''}">${t.text}</span>
+      </label>
+      <button class="todo-del" onclick="delTodo(${t.id})" title="刪除">✕</button>
+    </div>
+  `).join('');
+}
+
+function toggleTodo(id) {
+  todos = todos.map(t => t.id === id ? { ...t, done: !t.done } : t);
+  saveTodos();
+  renderTodos();
+}
+
+function addTodo(e) {
+  e.preventDefault();
+  const inp = document.getElementById('todoInput');
+  const val = inp.value.trim();
+  if (!val) return;
+  todos.push({ id: Date.now(), text: val, done: false });
+  inp.value = '';
+  saveTodos();
+  renderTodos();
+}
+
+function delTodo(id) {
+  todos = todos.filter(t => t.id !== id);
+  saveTodos();
+  renderTodos();
+}
+
+function saveTodos() {
+  try {
+    localStorage.setItem(LS_TODOS, JSON.stringify(todos));
+    flashSaved();
+  } catch (e) {}
+}
+
+function saveNotes() {
+  try {
+    localStorage.setItem(LS_NOTES, document.getElementById('clientNotes').value);
+    flashSaved();
+  } catch (e) {}
+}
+
+function flashSaved() {
+  const hint = document.getElementById('saveHint');
+  hint.textContent = '✓ 已自動儲存';
+  setTimeout(() => { hint.textContent = '💾 自動儲存中'; }, 1500);
+}
+
+initStorage();
+</script>
+</body>
+</html>
